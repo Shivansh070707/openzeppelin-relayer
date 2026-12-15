@@ -27,6 +27,7 @@ jobs:
     outputs:
       image_tag: ${{ steps.set-tag.outputs.TAG }}
       target_env: ${{ steps.env_check.outputs.ENV_NAME_TAG }}
+      aws_region: ${{ steps.env_check.outputs.AWS_REGION }}
     steps:
       - name: Checkout code
         uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 #v6
@@ -40,9 +41,11 @@ jobs:
 
           if   [ "${{ github.ref }}" = "refs/heads/dev" ]; then
               echo "ENV_NAME_TAG=development" >> $GITHUB_OUTPUT
+              echo "AWS_REGION=eu-north-1" >> $GITHUB_OUTPUT
 
           elif [ "${{ github.ref }}" = "refs/heads/prod" ]; then
               echo "ENV_NAME_TAG=production" >> $GITHUB_OUTPUT
+              echo "AWS_REGION=eu-central-1" >> $GITHUB_OUTPUT
           else
               echo "Unsupported branch: ${{ github.ref }}"
               exit 1
@@ -60,6 +63,11 @@ jobs:
       contents: read
     environment: ${{ needs.env-setup.outputs.target_env }}
     steps:
+      - name: Check AWS role configuration
+        env:
+          AWS_ROLE_ARN: ${{ secrets.ECR_PUSH_ROLE }}
+        run: ': "${AWS_ROLE_ARN:?Set the ECR_PUSH_ROLE secret for this GitHub Actions environment}"'
+
       - name: Checkout code
         uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 #v6
         with:
@@ -80,7 +88,7 @@ jobs:
         uses: aws-actions/configure-aws-credentials@7474bc4690e29a8392af63c5b98e7449536d5c3a #v4
         with:
           role-to-assume: ${{ secrets.ECR_PUSH_ROLE }}
-          aws-region: ${{ secrets.AWS_REGION }}
+          aws-region: ${{ needs.env-setup.outputs.aws_region }}
 
       - name: Login to Amazon ECR
         id: login-ecr
@@ -104,6 +112,11 @@ jobs:
       contents: read
     environment: ${{ needs.env-setup.outputs.target_env }}
     steps:
+      - name: Check AWS role configuration
+        env:
+          AWS_ROLE_ARN: ${{ secrets.RELAYER_CONFIG_ROLE }}
+        run: ': "${AWS_ROLE_ARN:?Set the RELAYER_CONFIG_ROLE secret for this GitHub Actions environment}"'
+
       - name: Checkout code
         uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 #v6
         with:
@@ -113,7 +126,7 @@ jobs:
         uses: aws-actions/configure-aws-credentials@7474bc4690e29a8392af63c5b98e7449536d5c3a #v4
         with:
           role-to-assume: ${{ secrets.RELAYER_CONFIG_ROLE }}
-          aws-region: ${{ secrets.AWS_REGION }}
+          aws-region: ${{ needs.env-setup.outputs.aws_region }}
 
       - name: Generate and validate config file
         id: generate-config
@@ -205,6 +218,11 @@ jobs:
       contents: read
     environment: ${{ needs.env-setup.outputs.target_env }}
     steps:
+      - name: Check AWS role configuration
+        env:
+          AWS_ROLE_ARN: ${{ secrets.ECS_DEPLOY_ROLE }}
+        run: ': "${AWS_ROLE_ARN:?Set the ECS_DEPLOY_ROLE secret for this GitHub Actions environment}"'
+
       - name: Checkout code
         uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 #v6
         with:
@@ -214,7 +232,7 @@ jobs:
         uses: aws-actions/configure-aws-credentials@7474bc4690e29a8392af63c5b98e7449536d5c3a #v4
         with:
           role-to-assume: ${{ secrets.ECS_DEPLOY_ROLE }}
-          aws-region: ${{ secrets.AWS_REGION }}
+          aws-region: ${{ needs.env-setup.outputs.aws_region }}
 
       - name: Login to Amazon ECR
         id: login-ecr
