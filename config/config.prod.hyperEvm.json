@@ -1,0 +1,1251 @@
+{
+  "relayers": [
+    {
+      "id": "handler_hyper_evm_1",
+      "name": "Handler HyperEVM 1",
+      "network": "hyper-evm-mainnet",
+      "paused": false,
+      "signer_id": "handler_1",
+      "network_type": "evm",
+      "custom_rpc_urls": [
+        {
+          "url": "HYPER_EVM_RPC_URL_1",
+          "weight": 100
+        },
+        {
+          "url": "HYPER_EVM_RPC_URL_2",
+          "weight": 100
+        },
+        {
+          "url": "https://rpc.hyperliquid.xyz/evm",
+          "weight": 20
+        }
+      ],
+      "policies": {
+        "min_balance": 50000000000000000,
+        "eip1559_pricing": true,
+        "gas_limit_estimation": true,
+        "gas_price_cap": 1000000000000,
+        "whitelist_receivers": [
+          "0x3b8c8d98dc64fda726076108c79104fd3a58dc42",
+          "0xb82948c839ed4f68197724541fe4d8a6d8b5b419",
+          "0xdcbc0c568f96b3ef3af8f08f009e155daa9919ba",
+          "0x7f15e6a87d831a5ea335ac38a4836591b5d0f46b",
+          "0x5ac76b9c2137b8a49d7f957fdd6335d6072e5200",
+          "0xb7b66a2fa21875cb62bb474a9d41808bdc77107b",
+          "0x31b8a2a4c9394894326e1c0c1e3af51afef2d3b4",
+          "0xda6c361e2dd5d0ef6ee6d80edb0fba6a2849261e",
+          "0x5ce01f1a785f7950ca4be02434f9ef2d6d65bae3",
+          "0xb199acfb688aa429acbee2c9badbc8be3491bc48",
+          "0xee0ce9b558be7aa1318b9cfe0db8310a3242ee3f",
+          "0xda7f6d6bde5aad71aaa075a90e976c94673d309c",
+          "0x6165520942f608afb88632dadd81b38ca1b8304e",
+          "0x125cba127cd0763413dda31becdee366ff60a676",
+          "0x780007bbc9fe46fe532402ef85da016848c563ff",
+          "0xf3e4f6e6861091a08068d87307857ca4dbc712ee",
+          "0x6516729cfaaf92ce62d2d8ca406bbe2341e62d28",
+          "0x79a86a652b6dec1e7f5727c9aa1c02e1c8af6e78",
+          "0xd09f0725dbb6bfc93d0ad34c3163923d1bb7f96d",
+          "0x2222222222222222222222222222222222222222"
+        ]
+      }
+    },
+    {
+      "id": "handler_hyper_evm_2",
+      "name": "Handler HyperEVM 2",
+      "network": "hyper-evm-mainnet",
+      "paused": false,
+      "signer_id": "handler_2",
+      "network_type": "evm",
+      "custom_rpc_urls": [
+        {
+          "url": "HYPER_EVM_RPC_URL_1",
+          "weight": 100
+        },
+        {
+          "url": "HYPER_EVM_RPC_URL_2",
+          "weight": 100
+        },
+        {
+          "url": "https://rpc.hyperliquid.xyz/evm",
+          "weight": 20
+        }
+      ],
+      "policies": {
+        "min_balance": 50000000000000000,
+        "eip1559_pricing": true,
+        "gas_limit_estimation": true,
+        "gas_price_cap": 1000000000000,
+        "whitelist_receivers": [
+          "0x3b8c8d98dc64fda726076108c79104fd3a58dc42",
+          "0xb82948c839ed4f68197724541fe4d8a6d8b5b419",
+          "0xdcbc0c568f96b3ef3af8f08f009e155daa9919ba",
+          "0x7f15e6a87d831a5ea335ac38a4836591b5d0f46b",
+          "0x5ac76b9c2137b8a49d7f957fdd6335d6072e5200",
+          "0xb7b66a2fa21875cb62bb474a9d41808bdc77107b",
+          "0x31b8a2a4c9394894326e1c0c1e3af51afef2d3b4",
+          "0xda6c361e2dd5d0ef6ee6d80edb0fba6a2849261e",
+          "0x5ce01f1a785f7950ca4be02434f9ef2d6d65bae3",
+          "0xb199acfb688aa429acbee2c9badbc8be3491bc48",
+          "0xee0ce9b558be7aa1318b9cfe0db8310a3242ee3f",
+          "0xda7f6d6bde5aad71aaa075a90e976c94673d309c",
+          "0x6165520942f608afb88632dadd81b38ca1b8304e",
+          "0x125cba127cd0763413dda31becdee366ff60a676",
+          "0x780007bbc9fe46fe532402ef85da016848c563ff",
+          "0xf3e4f6e6861091a08068d87307857ca4dbc712ee",
+          "0x6516729cfaaf92ce62d2d8ca406bbe2341e62d28",
+          "0x79a86a652b6dec1e7f5727c9aa1c02e1c8af6e78",
+          "0xd09f0725dbb6bfc93d0ad34c3163923d1bb7f96d",
+          "0x2222222222222222222222222222222222222222"
+        ]
+      }
+    },
+    {
+      "id": "handler_hyper_evm_3",
+      "name": "Handler HyperEVM 3",
+      "network": "hyper-evm-mainnet",
+      "paused": false,
+      "signer_id": "handler_3",
+      "network_type": "evm",
+      "custom_rpc_urls": [
+        {
+          "url": "HYPER_EVM_RPC_URL_1",
+          "weight": 100
+        },
+        {
+          "url": "HYPER_EVM_RPC_URL_2",
+          "weight": 100
+        },
+        {
+          "url": "https://rpc.hyperliquid.xyz/evm",
+          "weight": 20
+        }
+      ],
+      "policies": {
+        "min_balance": 50000000000000000,
+        "eip1559_pricing": true,
+        "gas_limit_estimation": true,
+        "gas_price_cap": 1000000000000,
+        "whitelist_receivers": [
+          "0x3b8c8d98dc64fda726076108c79104fd3a58dc42",
+          "0xb82948c839ed4f68197724541fe4d8a6d8b5b419",
+          "0xdcbc0c568f96b3ef3af8f08f009e155daa9919ba",
+          "0x7f15e6a87d831a5ea335ac38a4836591b5d0f46b",
+          "0x5ac76b9c2137b8a49d7f957fdd6335d6072e5200",
+          "0xb7b66a2fa21875cb62bb474a9d41808bdc77107b",
+          "0x31b8a2a4c9394894326e1c0c1e3af51afef2d3b4",
+          "0xda6c361e2dd5d0ef6ee6d80edb0fba6a2849261e",
+          "0x5ce01f1a785f7950ca4be02434f9ef2d6d65bae3",
+          "0xb199acfb688aa429acbee2c9badbc8be3491bc48",
+          "0xee0ce9b558be7aa1318b9cfe0db8310a3242ee3f",
+          "0xda7f6d6bde5aad71aaa075a90e976c94673d309c",
+          "0x6165520942f608afb88632dadd81b38ca1b8304e",
+          "0x125cba127cd0763413dda31becdee366ff60a676",
+          "0x780007bbc9fe46fe532402ef85da016848c563ff",
+          "0xf3e4f6e6861091a08068d87307857ca4dbc712ee",
+          "0x6516729cfaaf92ce62d2d8ca406bbe2341e62d28",
+          "0x79a86a652b6dec1e7f5727c9aa1c02e1c8af6e78",
+          "0xd09f0725dbb6bfc93d0ad34c3163923d1bb7f96d",
+          "0x2222222222222222222222222222222222222222"
+        ]
+      }
+    },
+    {
+      "id": "handler_hyper_evm_4",
+      "name": "Handler HyperEVM 4",
+      "network": "hyper-evm-mainnet",
+      "paused": false,
+      "signer_id": "handler_4",
+      "network_type": "evm",
+      "custom_rpc_urls": [
+        {
+          "url": "HYPER_EVM_RPC_URL_1",
+          "weight": 100
+        },
+        {
+          "url": "HYPER_EVM_RPC_URL_2",
+          "weight": 100
+        },
+        {
+          "url": "https://rpc.hyperliquid.xyz/evm",
+          "weight": 20
+        }
+      ],
+      "policies": {
+        "min_balance": 50000000000000000,
+        "eip1559_pricing": true,
+        "gas_limit_estimation": true,
+        "gas_price_cap": 1000000000000,
+        "whitelist_receivers": [
+          "0x3b8c8d98dc64fda726076108c79104fd3a58dc42",
+          "0xb82948c839ed4f68197724541fe4d8a6d8b5b419",
+          "0xdcbc0c568f96b3ef3af8f08f009e155daa9919ba",
+          "0x7f15e6a87d831a5ea335ac38a4836591b5d0f46b",
+          "0x5ac76b9c2137b8a49d7f957fdd6335d6072e5200",
+          "0xb7b66a2fa21875cb62bb474a9d41808bdc77107b",
+          "0x31b8a2a4c9394894326e1c0c1e3af51afef2d3b4",
+          "0xda6c361e2dd5d0ef6ee6d80edb0fba6a2849261e",
+          "0x5ce01f1a785f7950ca4be02434f9ef2d6d65bae3",
+          "0xb199acfb688aa429acbee2c9badbc8be3491bc48",
+          "0xee0ce9b558be7aa1318b9cfe0db8310a3242ee3f",
+          "0xda7f6d6bde5aad71aaa075a90e976c94673d309c",
+          "0x6165520942f608afb88632dadd81b38ca1b8304e",
+          "0x125cba127cd0763413dda31becdee366ff60a676",
+          "0x780007bbc9fe46fe532402ef85da016848c563ff",
+          "0xf3e4f6e6861091a08068d87307857ca4dbc712ee",
+          "0x6516729cfaaf92ce62d2d8ca406bbe2341e62d28",
+          "0x79a86a652b6dec1e7f5727c9aa1c02e1c8af6e78",
+          "0xd09f0725dbb6bfc93d0ad34c3163923d1bb7f96d",
+          "0x2222222222222222222222222222222222222222"
+        ]
+      }
+    },
+    {
+      "id": "handler_hyper_evm_5",
+      "name": "Handler HyperEVM 5",
+      "network": "hyper-evm-mainnet",
+      "paused": false,
+      "signer_id": "handler_5",
+      "network_type": "evm",
+      "custom_rpc_urls": [
+        {
+          "url": "HYPER_EVM_RPC_URL_1",
+          "weight": 100
+        },
+        {
+          "url": "HYPER_EVM_RPC_URL_2",
+          "weight": 100
+        },
+        {
+          "url": "https://rpc.hyperliquid.xyz/evm",
+          "weight": 20
+        }
+      ],
+      "policies": {
+        "min_balance": 50000000000000000,
+        "eip1559_pricing": true,
+        "gas_limit_estimation": true,
+        "gas_price_cap": 1000000000000,
+        "whitelist_receivers": [
+          "0x3b8c8d98dc64fda726076108c79104fd3a58dc42",
+          "0xb82948c839ed4f68197724541fe4d8a6d8b5b419",
+          "0xdcbc0c568f96b3ef3af8f08f009e155daa9919ba",
+          "0x7f15e6a87d831a5ea335ac38a4836591b5d0f46b",
+          "0x5ac76b9c2137b8a49d7f957fdd6335d6072e5200",
+          "0xb7b66a2fa21875cb62bb474a9d41808bdc77107b",
+          "0x31b8a2a4c9394894326e1c0c1e3af51afef2d3b4",
+          "0xda6c361e2dd5d0ef6ee6d80edb0fba6a2849261e",
+          "0x5ce01f1a785f7950ca4be02434f9ef2d6d65bae3",
+          "0xb199acfb688aa429acbee2c9badbc8be3491bc48",
+          "0xee0ce9b558be7aa1318b9cfe0db8310a3242ee3f",
+          "0xda7f6d6bde5aad71aaa075a90e976c94673d309c",
+          "0x6165520942f608afb88632dadd81b38ca1b8304e",
+          "0x125cba127cd0763413dda31becdee366ff60a676",
+          "0x780007bbc9fe46fe532402ef85da016848c563ff",
+          "0xf3e4f6e6861091a08068d87307857ca4dbc712ee",
+          "0x6516729cfaaf92ce62d2d8ca406bbe2341e62d28",
+          "0x79a86a652b6dec1e7f5727c9aa1c02e1c8af6e78",
+          "0xd09f0725dbb6bfc93d0ad34c3163923d1bb7f96d",
+          "0x2222222222222222222222222222222222222222"
+        ]
+      }
+    },
+    {
+      "id": "leverage_bot_hyper_evm_1",
+      "name": "Leverage Bot HyperEVM 1",
+      "network": "hyper-evm-mainnet",
+      "paused": false,
+      "signer_id": "leverage_bot_1",
+      "network_type": "evm",
+      "custom_rpc_urls": [
+        {
+          "url": "HYPER_EVM_RPC_URL_1",
+          "weight": 100
+        },
+        {
+          "url": "HYPER_EVM_RPC_URL_2",
+          "weight": 100
+        },
+        {
+          "url": "https://rpc.hyperliquid.xyz/evm",
+          "weight": 20
+        }
+      ],
+      "policies": {
+        "min_balance": 50000000000000000,
+        "eip1559_pricing": true,
+        "gas_limit_estimation": false,
+        "gas_price_cap": 1000000000000,
+        "whitelist_receivers": [
+          "0xe8ec5ae94e8efa68914000b528eb7b7a6470384d"
+        ]
+      }
+    },
+    {
+      "id": "leverage_bot_hyper_evm_2",
+      "name": "Leverage Bot HyperEVM 2",
+      "network": "hyper-evm-mainnet",
+      "paused": false,
+      "signer_id": "leverage_bot_2",
+      "network_type": "evm",
+      "custom_rpc_urls": [
+        {
+          "url": "HYPER_EVM_RPC_URL_1",
+          "weight": 100
+        },
+        {
+          "url": "HYPER_EVM_RPC_URL_2",
+          "weight": 100
+        },
+        {
+          "url": "https://rpc.hyperliquid.xyz/evm",
+          "weight": 20
+        }
+      ],
+      "policies": {
+        "min_balance": 50000000000000000,
+        "eip1559_pricing": true,
+        "gas_limit_estimation": false,
+        "gas_price_cap": 1000000000000,
+        "whitelist_receivers": [
+          "0xe8ec5ae94e8efa68914000b528eb7b7a6470384d"
+        ]
+      }
+    },
+    {
+      "id": "leverage_bot_hyper_evm_3",
+      "name": "Leverage Bot HyperEVM 3",
+      "network": "hyper-evm-mainnet",
+      "paused": false,
+      "signer_id": "leverage_bot_3",
+      "network_type": "evm",
+      "custom_rpc_urls": [
+        {
+          "url": "HYPER_EVM_RPC_URL_1",
+          "weight": 100
+        },
+        {
+          "url": "HYPER_EVM_RPC_URL_2",
+          "weight": 100
+        },
+        {
+          "url": "https://rpc.hyperliquid.xyz/evm",
+          "weight": 20
+        }
+      ],
+      "policies": {
+        "min_balance": 50000000000000000,
+        "eip1559_pricing": true,
+        "gas_limit_estimation": false,
+        "gas_price_cap": 1000000000000,
+        "whitelist_receivers": [
+          "0xe8ec5ae94e8efa68914000b528eb7b7a6470384d"
+        ]
+      }
+    },
+    {
+      "id": "leverage_bot_hyper_evm_4",
+      "name": "Leverage Bot HyperEVM 4",
+      "network": "hyper-evm-mainnet",
+      "paused": false,
+      "signer_id": "leverage_bot_4",
+      "network_type": "evm",
+      "custom_rpc_urls": [
+        {
+          "url": "HYPER_EVM_RPC_URL_1",
+          "weight": 100
+        },
+        {
+          "url": "HYPER_EVM_RPC_URL_2",
+          "weight": 100
+        },
+        {
+          "url": "https://rpc.hyperliquid.xyz/evm",
+          "weight": 20
+        }
+      ],
+      "policies": {
+        "min_balance": 50000000000000000,
+        "eip1559_pricing": true,
+        "gas_limit_estimation": false,
+        "gas_price_cap": 1000000000000,
+        "whitelist_receivers": [
+          "0xe8ec5ae94e8efa68914000b528eb7b7a6470384d"
+        ]
+      }
+    },
+    {
+      "id": "leverage_bot_hyper_evm_5",
+      "name": "Leverage Bot HyperEVM 5",
+      "network": "hyper-evm-mainnet",
+      "paused": false,
+      "signer_id": "leverage_bot_5",
+      "network_type": "evm",
+      "custom_rpc_urls": [
+        {
+          "url": "HYPER_EVM_RPC_URL_1",
+          "weight": 100
+        },
+        {
+          "url": "HYPER_EVM_RPC_URL_2",
+          "weight": 100
+        },
+        {
+          "url": "https://rpc.hyperliquid.xyz/evm",
+          "weight": 20
+        }
+      ],
+      "policies": {
+        "min_balance": 50000000000000000,
+        "eip1559_pricing": true,
+        "gas_limit_estimation": false,
+        "gas_price_cap": 1000000000000,
+        "whitelist_receivers": [
+          "0xe8ec5ae94e8efa68914000b528eb7b7a6470384d"
+        ]
+      }
+    },
+    {
+      "id": "fund_allocator_hyper_evm_1",
+      "name": "Fund Allocator HyperEVM 1",
+      "network": "hyper-evm-mainnet",
+      "paused": false,
+      "signer_id": "fund_allocator_1",
+      "network_type": "evm",
+      "custom_rpc_urls": [
+        {
+          "url": "HYPER_EVM_RPC_URL_1",
+          "weight": 100
+        },
+        {
+          "url": "HYPER_EVM_RPC_URL_2",
+          "weight": 100
+        },
+        {
+          "url": "https://rpc.hyperliquid.xyz/evm",
+          "weight": 20
+        }
+      ],
+      "policies": {
+        "min_balance": 50000000000000000,
+        "eip1559_pricing": true,
+        "gas_limit_estimation": true,
+        "gas_price_cap": 1000000000000,
+        "whitelist_receivers": [
+          "0x3b8c8d98dc64fda726076108c79104fd3a58dc42",
+          "0xb82948c839ed4f68197724541fe4d8a6d8b5b419",
+          "0xdcbc0c568f96b3ef3af8f08f009e155daa9919ba",
+          "0x7f15e6a87d831a5ea335ac38a4836591b5d0f46b",
+          "0x5ac76b9c2137b8a49d7f957fdd6335d6072e5200",
+          "0xb7b66a2fa21875cb62bb474a9d41808bdc77107b",
+          "0x31b8a2a4c9394894326e1c0c1e3af51afef2d3b4",
+          "0xda6c361e2dd5d0ef6ee6d80edb0fba6a2849261e",
+          "0x5ce01f1a785f7950ca4be02434f9ef2d6d65bae3",
+          "0xb199acfb688aa429acbee2c9badbc8be3491bc48",
+          "0xee0ce9b558be7aa1318b9cfe0db8310a3242ee3f",
+          "0xda7f6d6bde5aad71aaa075a90e976c94673d309c",
+          "0x6165520942f608afb88632dadd81b38ca1b8304e",
+          "0x125cba127cd0763413dda31becdee366ff60a676",
+          "0x780007bbc9fe46fe532402ef85da016848c563ff",
+          "0xf3e4f6e6861091a08068d87307857ca4dbc712ee",
+          "0x79a86a652b6dec1e7f5727c9aa1c02e1c8af6e78",
+          "0xd09f0725dbb6bfc93d0ad34c3163923d1bb7f96d",
+          "0x4f5cdd08efdcf0e9a09e0ed10849f1102b17882d"
+        ]
+      }
+    },
+    {
+      "id": "fund_allocator_hyper_evm_2",
+      "name": "Fund Allocator HyperEVM 2",
+      "network": "hyper-evm-mainnet",
+      "paused": false,
+      "signer_id": "fund_allocator_2",
+      "network_type": "evm",
+      "custom_rpc_urls": [
+        {
+          "url": "HYPER_EVM_RPC_URL_1",
+          "weight": 100
+        },
+        {
+          "url": "HYPER_EVM_RPC_URL_2",
+          "weight": 100
+        },
+        {
+          "url": "https://rpc.hyperliquid.xyz/evm",
+          "weight": 20
+        }
+      ],
+      "policies": {
+        "min_balance": 50000000000000000,
+        "eip1559_pricing": true,
+        "gas_limit_estimation": true,
+        "gas_price_cap": 1000000000000,
+        "whitelist_receivers": [
+          "0x3b8c8d98dc64fda726076108c79104fd3a58dc42",
+          "0xb82948c839ed4f68197724541fe4d8a6d8b5b419",
+          "0xdcbc0c568f96b3ef3af8f08f009e155daa9919ba",
+          "0x7f15e6a87d831a5ea335ac38a4836591b5d0f46b",
+          "0x5ac76b9c2137b8a49d7f957fdd6335d6072e5200",
+          "0xb7b66a2fa21875cb62bb474a9d41808bdc77107b",
+          "0x31b8a2a4c9394894326e1c0c1e3af51afef2d3b4",
+          "0xda6c361e2dd5d0ef6ee6d80edb0fba6a2849261e",
+          "0x5ce01f1a785f7950ca4be02434f9ef2d6d65bae3",
+          "0xb199acfb688aa429acbee2c9badbc8be3491bc48",
+          "0xee0ce9b558be7aa1318b9cfe0db8310a3242ee3f",
+          "0xda7f6d6bde5aad71aaa075a90e976c94673d309c",
+          "0x6165520942f608afb88632dadd81b38ca1b8304e",
+          "0x125cba127cd0763413dda31becdee366ff60a676",
+          "0x780007bbc9fe46fe532402ef85da016848c563ff",
+          "0xf3e4f6e6861091a08068d87307857ca4dbc712ee",
+          "0x79a86a652b6dec1e7f5727c9aa1c02e1c8af6e78",
+          "0xd09f0725dbb6bfc93d0ad34c3163923d1bb7f96d",
+          "0x4f5cdd08efdcf0e9a09e0ed10849f1102b17882d"
+        ]
+      }
+    },
+    {
+      "id": "fund_allocator_hyper_evm_3",
+      "name": "Fund Allocator HyperEVM 3",
+      "network": "hyper-evm-mainnet",
+      "paused": false,
+      "signer_id": "fund_allocator_3",
+      "network_type": "evm",
+      "custom_rpc_urls": [
+        {
+          "url": "HYPER_EVM_RPC_URL_1",
+          "weight": 100
+        },
+        {
+          "url": "HYPER_EVM_RPC_URL_2",
+          "weight": 100
+        },
+        {
+          "url": "https://rpc.hyperliquid.xyz/evm",
+          "weight": 20
+        }
+      ],
+      "policies": {
+        "min_balance": 50000000000000000,
+        "eip1559_pricing": true,
+        "gas_limit_estimation": true,
+        "gas_price_cap": 1000000000000,
+        "whitelist_receivers": [
+          "0x3b8c8d98dc64fda726076108c79104fd3a58dc42",
+          "0xb82948c839ed4f68197724541fe4d8a6d8b5b419",
+          "0xdcbc0c568f96b3ef3af8f08f009e155daa9919ba",
+          "0x7f15e6a87d831a5ea335ac38a4836591b5d0f46b",
+          "0x5ac76b9c2137b8a49d7f957fdd6335d6072e5200",
+          "0xb7b66a2fa21875cb62bb474a9d41808bdc77107b",
+          "0x31b8a2a4c9394894326e1c0c1e3af51afef2d3b4",
+          "0xda6c361e2dd5d0ef6ee6d80edb0fba6a2849261e",
+          "0x5ce01f1a785f7950ca4be02434f9ef2d6d65bae3",
+          "0xb199acfb688aa429acbee2c9badbc8be3491bc48",
+          "0xee0ce9b558be7aa1318b9cfe0db8310a3242ee3f",
+          "0xda7f6d6bde5aad71aaa075a90e976c94673d309c",
+          "0x6165520942f608afb88632dadd81b38ca1b8304e",
+          "0x125cba127cd0763413dda31becdee366ff60a676",
+          "0x780007bbc9fe46fe532402ef85da016848c563ff",
+          "0xf3e4f6e6861091a08068d87307857ca4dbc712ee",
+          "0x79a86a652b6dec1e7f5727c9aa1c02e1c8af6e78",
+          "0xd09f0725dbb6bfc93d0ad34c3163923d1bb7f96d",
+          "0x4f5cdd08efdcf0e9a09e0ed10849f1102b17882d"
+        ]
+      }
+    },
+    {
+      "id": "fund_allocator_hyper_evm_4",
+      "name": "Fund Allocator HyperEVM 4",
+      "network": "hyper-evm-mainnet",
+      "paused": false,
+      "signer_id": "fund_allocator_4",
+      "network_type": "evm",
+      "custom_rpc_urls": [
+        {
+          "url": "HYPER_EVM_RPC_URL_1",
+          "weight": 100
+        },
+        {
+          "url": "HYPER_EVM_RPC_URL_2",
+          "weight": 100
+        },
+        {
+          "url": "https://rpc.hyperliquid.xyz/evm",
+          "weight": 20
+        }
+      ],
+      "policies": {
+        "min_balance": 50000000000000000,
+        "eip1559_pricing": true,
+        "gas_limit_estimation": true,
+        "gas_price_cap": 1000000000000,
+        "whitelist_receivers": [
+          "0x3b8c8d98dc64fda726076108c79104fd3a58dc42",
+          "0xb82948c839ed4f68197724541fe4d8a6d8b5b419",
+          "0xdcbc0c568f96b3ef3af8f08f009e155daa9919ba",
+          "0x7f15e6a87d831a5ea335ac38a4836591b5d0f46b",
+          "0x5ac76b9c2137b8a49d7f957fdd6335d6072e5200",
+          "0xb7b66a2fa21875cb62bb474a9d41808bdc77107b",
+          "0x31b8a2a4c9394894326e1c0c1e3af51afef2d3b4",
+          "0xda6c361e2dd5d0ef6ee6d80edb0fba6a2849261e",
+          "0x5ce01f1a785f7950ca4be02434f9ef2d6d65bae3",
+          "0xb199acfb688aa429acbee2c9badbc8be3491bc48",
+          "0xee0ce9b558be7aa1318b9cfe0db8310a3242ee3f",
+          "0xda7f6d6bde5aad71aaa075a90e976c94673d309c",
+          "0x6165520942f608afb88632dadd81b38ca1b8304e",
+          "0x125cba127cd0763413dda31becdee366ff60a676",
+          "0x780007bbc9fe46fe532402ef85da016848c563ff",
+          "0xf3e4f6e6861091a08068d87307857ca4dbc712ee",
+          "0x79a86a652b6dec1e7f5727c9aa1c02e1c8af6e78",
+          "0xd09f0725dbb6bfc93d0ad34c3163923d1bb7f96d",
+          "0x4f5cdd08efdcf0e9a09e0ed10849f1102b17882d"
+        ]
+      }
+    },
+    {
+      "id": "fund_allocator_hyper_evm_5",
+      "name": "Fund Allocator HyperEVM 5",
+      "network": "hyper-evm-mainnet",
+      "paused": false,
+      "signer_id": "fund_allocator_5",
+      "network_type": "evm",
+      "custom_rpc_urls": [
+        {
+          "url": "HYPER_EVM_RPC_URL_1",
+          "weight": 100
+        },
+        {
+          "url": "HYPER_EVM_RPC_URL_2",
+          "weight": 100
+        },
+        {
+          "url": "https://rpc.hyperliquid.xyz/evm",
+          "weight": 20
+        }
+      ],
+      "policies": {
+        "min_balance": 50000000000000000,
+        "eip1559_pricing": true,
+        "gas_limit_estimation": true,
+        "gas_price_cap": 1000000000000,
+        "whitelist_receivers": [
+          "0x3b8c8d98dc64fda726076108c79104fd3a58dc42",
+          "0xb82948c839ed4f68197724541fe4d8a6d8b5b419",
+          "0xdcbc0c568f96b3ef3af8f08f009e155daa9919ba",
+          "0x7f15e6a87d831a5ea335ac38a4836591b5d0f46b",
+          "0x5ac76b9c2137b8a49d7f957fdd6335d6072e5200",
+          "0xb7b66a2fa21875cb62bb474a9d41808bdc77107b",
+          "0x31b8a2a4c9394894326e1c0c1e3af51afef2d3b4",
+          "0xda6c361e2dd5d0ef6ee6d80edb0fba6a2849261e",
+          "0x5ce01f1a785f7950ca4be02434f9ef2d6d65bae3",
+          "0xb199acfb688aa429acbee2c9badbc8be3491bc48",
+          "0xee0ce9b558be7aa1318b9cfe0db8310a3242ee3f",
+          "0xda7f6d6bde5aad71aaa075a90e976c94673d309c",
+          "0x6165520942f608afb88632dadd81b38ca1b8304e",
+          "0x125cba127cd0763413dda31becdee366ff60a676",
+          "0x780007bbc9fe46fe532402ef85da016848c563ff",
+          "0xf3e4f6e6861091a08068d87307857ca4dbc712ee",
+          "0x79a86a652b6dec1e7f5727c9aa1c02e1c8af6e78",
+          "0xd09f0725dbb6bfc93d0ad34c3163923d1bb7f96d",
+          "0x4f5cdd08efdcf0e9a09e0ed10849f1102b17882d"
+        ]
+      }
+    },
+    {
+      "id": "liquidator_bot_hyper_evm_1",
+      "name": "Liquidator Bot HyperEVM 1",
+      "network": "hyper-evm-mainnet",
+      "paused": false,
+      "signer_id": "liquidator_bot_1",
+      "network_type": "evm",
+      "custom_rpc_urls": [
+        {
+          "url": "HYPER_EVM_RPC_URL_1",
+          "weight": 100
+        },
+        {
+          "url": "HYPER_EVM_RPC_URL_2",
+          "weight": 100
+        },
+        {
+          "url": "https://rpc.hyperliquid.xyz/evm",
+          "weight": 20
+        }
+      ],
+      "policies": {
+        "min_balance": 50000000000000000,
+        "eip1559_pricing": true,
+        "gas_limit_estimation": true,
+        "gas_price_cap": 1000000000000,
+        "whitelist_receivers": [
+          "0x41346cfc861ac683c6f575ff041a9a5aa36b4b9b",
+          "0xf296cc9c08a92e86b1c3a04b10ccf711d996ea50",
+          "0xe8ec5ae94e8efa68914000b528eb7b7a6470384d",
+          "0x8c6eb3c8d1fddc752684274fb4a3eb98dbe9cd26",
+          "0x5555555555555555555555555555555555555555",
+          "0xfd739d4e423301ce9385c1fb8850539d657c296d",
+          "0xb88339cb7199b77e23db6e890353e22632ba630f",
+          "0xb8ce59fc3717ada4c02eadf9682a9e934f625ebb"
+        ]
+      }
+    },
+    {
+      "id": "liquidator_bot_hyper_evm_2",
+      "name": "Liquidator Bot HyperEVM 2",
+      "network": "hyper-evm-mainnet",
+      "paused": false,
+      "signer_id": "liquidator_bot_2",
+      "network_type": "evm",
+      "custom_rpc_urls": [
+        {
+          "url": "HYPER_EVM_RPC_URL_1",
+          "weight": 100
+        },
+        {
+          "url": "HYPER_EVM_RPC_URL_2",
+          "weight": 100
+        },
+        {
+          "url": "https://rpc.hyperliquid.xyz/evm",
+          "weight": 20
+        }
+      ],
+      "policies": {
+        "min_balance": 50000000000000000,
+        "eip1559_pricing": true,
+        "gas_limit_estimation": true,
+        "gas_price_cap": 1000000000000,
+        "whitelist_receivers": [
+          "0x41346cfc861ac683c6f575ff041a9a5aa36b4b9b",
+          "0xf296cc9c08a92e86b1c3a04b10ccf711d996ea50",
+          "0xe8ec5ae94e8efa68914000b528eb7b7a6470384d",
+          "0x8c6eb3c8d1fddc752684274fb4a3eb98dbe9cd26",
+          "0x5555555555555555555555555555555555555555",
+          "0xfd739d4e423301ce9385c1fb8850539d657c296d",
+          "0xb88339cb7199b77e23db6e890353e22632ba630f",
+          "0xb8ce59fc3717ada4c02eadf9682a9e934f625ebb"
+        ]
+      }
+    },
+    {
+      "id": "liquidator_bot_hyper_evm_3",
+      "name": "Liquidator Bot HyperEVM 3",
+      "network": "hyper-evm-mainnet",
+      "paused": false,
+      "signer_id": "liquidator_bot_3",
+      "network_type": "evm",
+      "custom_rpc_urls": [
+        {
+          "url": "HYPER_EVM_RPC_URL_1",
+          "weight": 100
+        },
+        {
+          "url": "HYPER_EVM_RPC_URL_2",
+          "weight": 100
+        },
+        {
+          "url": "https://rpc.hyperliquid.xyz/evm",
+          "weight": 20
+        }
+      ],
+      "policies": {
+        "min_balance": 50000000000000000,
+        "eip1559_pricing": true,
+        "gas_limit_estimation": true,
+        "gas_price_cap": 1000000000000,
+        "whitelist_receivers": [
+          "0x41346cfc861ac683c6f575ff041a9a5aa36b4b9b",
+          "0xf296cc9c08a92e86b1c3a04b10ccf711d996ea50",
+          "0xe8ec5ae94e8efa68914000b528eb7b7a6470384d",
+          "0x8c6eb3c8d1fddc752684274fb4a3eb98dbe9cd26",
+          "0x5555555555555555555555555555555555555555",
+          "0xfd739d4e423301ce9385c1fb8850539d657c296d",
+          "0xb88339cb7199b77e23db6e890353e22632ba630f",
+          "0xb8ce59fc3717ada4c02eadf9682a9e934f625ebb"
+        ]
+      }
+    },
+    {
+      "id": "liquidator_bot_hyper_evm_4",
+      "name": "Liquidator Bot HyperEVM 4",
+      "network": "hyper-evm-mainnet",
+      "paused": false,
+      "signer_id": "liquidator_bot_4",
+      "network_type": "evm",
+      "custom_rpc_urls": [
+        {
+          "url": "HYPER_EVM_RPC_URL_1",
+          "weight": 100
+        },
+        {
+          "url": "HYPER_EVM_RPC_URL_2",
+          "weight": 100
+        },
+        {
+          "url": "https://rpc.hyperliquid.xyz/evm",
+          "weight": 20
+        }
+      ],
+      "policies": {
+        "min_balance": 50000000000000000,
+        "eip1559_pricing": true,
+        "gas_limit_estimation": true,
+        "gas_price_cap": 1000000000000,
+        "whitelist_receivers": [
+          "0x41346cfc861ac683c6f575ff041a9a5aa36b4b9b",
+          "0xf296cc9c08a92e86b1c3a04b10ccf711d996ea50",
+          "0xe8ec5ae94e8efa68914000b528eb7b7a6470384d",
+          "0x8c6eb3c8d1fddc752684274fb4a3eb98dbe9cd26",
+          "0x5555555555555555555555555555555555555555",
+          "0xfd739d4e423301ce9385c1fb8850539d657c296d",
+          "0xb88339cb7199b77e23db6e890353e22632ba630f",
+          "0xb8ce59fc3717ada4c02eadf9682a9e934f625ebb"
+        ]
+      }
+    },
+    {
+      "id": "liquidator_bot_hyper_evm_5",
+      "name": "Liquidator Bot HyperEVM 5",
+      "network": "hyper-evm-mainnet",
+      "paused": false,
+      "signer_id": "liquidator_bot_5",
+      "network_type": "evm",
+      "custom_rpc_urls": [
+        {
+          "url": "HYPER_EVM_RPC_URL_1",
+          "weight": 100
+        },
+        {
+          "url": "HYPER_EVM_RPC_URL_2",
+          "weight": 100
+        },
+        {
+          "url": "https://rpc.hyperliquid.xyz/evm",
+          "weight": 20
+        }
+      ],
+      "policies": {
+        "min_balance": 50000000000000000,
+        "eip1559_pricing": true,
+        "gas_limit_estimation": true,
+        "gas_price_cap": 1000000000000,
+        "whitelist_receivers": [
+          "0x41346cfc861ac683c6f575ff041a9a5aa36b4b9b",
+          "0xf296cc9c08a92e86b1c3a04b10ccf711d996ea50",
+          "0xe8ec5ae94e8efa68914000b528eb7b7a6470384d",
+          "0x8c6eb3c8d1fddc752684274fb4a3eb98dbe9cd26",
+          "0x5555555555555555555555555555555555555555",
+          "0xfd739d4e423301ce9385c1fb8850539d657c296d",
+          "0xb88339cb7199b77e23db6e890353e22632ba630f",
+          "0xb8ce59fc3717ada4c02eadf9682a9e934f625ebb"
+        ]
+      }
+    },
+    {
+      "id": "debt_curator_hyper_evm_1",
+      "name": "Debt Curator HyperEVM 1",
+      "network": "hyper-evm-mainnet",
+      "paused": false,
+      "signer_id": "debt_curator_1",
+      "network_type": "evm",
+      "custom_rpc_urls": [
+        {
+          "url": "HYPER_EVM_RPC_URL_1",
+          "weight": 100
+        },
+        {
+          "url": "HYPER_EVM_RPC_URL_2",
+          "weight": 100
+        },
+        {
+          "url": "https://rpc.hyperliquid.xyz/evm",
+          "weight": 20
+        }
+      ],
+      "policies": {
+        "min_balance": 50000000000000000,
+        "eip1559_pricing": true,
+        "gas_limit_estimation": true,
+        "gas_price_cap": 1000000000000,
+        "whitelist_receivers": [
+          "0xc9e29dbe851ff1715f31d3715905b87009fcd864"
+        ]
+      }
+    },
+    {
+      "id": "debt_curator_hyper_evm_2",
+      "name": "Debt Curator HyperEVM 2",
+      "network": "hyper-evm-mainnet",
+      "paused": false,
+      "signer_id": "debt_curator_2",
+      "network_type": "evm",
+      "custom_rpc_urls": [
+        {
+          "url": "HYPER_EVM_RPC_URL_1",
+          "weight": 100
+        },
+        {
+          "url": "HYPER_EVM_RPC_URL_2",
+          "weight": 100
+        },
+        {
+          "url": "https://rpc.hyperliquid.xyz/evm",
+          "weight": 20
+        }
+      ],
+      "policies": {
+        "min_balance": 50000000000000000,
+        "eip1559_pricing": true,
+        "gas_limit_estimation": true,
+        "gas_price_cap": 1000000000000,
+        "whitelist_receivers": [
+          "0xc9e29dbe851ff1715f31d3715905b87009fcd864"
+        ]
+      }
+    },
+    {
+      "id": "debt_curator_hyper_evm_3",
+      "name": "Debt Curator HyperEVM 3",
+      "network": "hyper-evm-mainnet",
+      "paused": false,
+      "signer_id": "debt_curator_3",
+      "network_type": "evm",
+      "custom_rpc_urls": [
+        {
+          "url": "HYPER_EVM_RPC_URL_1",
+          "weight": 100
+        },
+        {
+          "url": "HYPER_EVM_RPC_URL_2",
+          "weight": 100
+        },
+        {
+          "url": "https://rpc.hyperliquid.xyz/evm",
+          "weight": 20
+        }
+      ],
+      "policies": {
+        "min_balance": 50000000000000000,
+        "eip1559_pricing": true,
+        "gas_limit_estimation": true,
+        "gas_price_cap": 1000000000000,
+        "whitelist_receivers": [
+          "0xc9e29dbe851ff1715f31d3715905b87009fcd864"
+        ]
+      }
+    },
+    {
+      "id": "debt_curator_hyper_evm_4",
+      "name": "Debt Curator HyperEVM 4",
+      "network": "hyper-evm-mainnet",
+      "paused": false,
+      "signer_id": "debt_curator_4",
+      "network_type": "evm",
+      "custom_rpc_urls": [
+        {
+          "url": "HYPER_EVM_RPC_URL_1",
+          "weight": 100
+        },
+        {
+          "url": "HYPER_EVM_RPC_URL_2",
+          "weight": 100
+        },
+        {
+          "url": "https://rpc.hyperliquid.xyz/evm",
+          "weight": 20
+        }
+      ],
+      "policies": {
+        "min_balance": 50000000000000000,
+        "eip1559_pricing": true,
+        "gas_limit_estimation": true,
+        "gas_price_cap": 1000000000000,
+        "whitelist_receivers": [
+          "0xc9e29dbe851ff1715f31d3715905b87009fcd864"
+        ]
+      }
+    },
+    {
+      "id": "debt_curator_hyper_evm_5",
+      "name": "Debt Curator HyperEVM 5",
+      "network": "hyper-evm-mainnet",
+      "paused": false,
+      "signer_id": "debt_curator_5",
+      "network_type": "evm",
+      "custom_rpc_urls": [
+        {
+          "url": "HYPER_EVM_RPC_URL_1",
+          "weight": 100
+        },
+        {
+          "url": "HYPER_EVM_RPC_URL_2",
+          "weight": 100
+        },
+        {
+          "url": "https://rpc.hyperliquid.xyz/evm",
+          "weight": 20
+        }
+      ],
+      "policies": {
+        "min_balance": 50000000000000000,
+        "eip1559_pricing": true,
+        "gas_limit_estimation": true,
+        "gas_price_cap": 1000000000000,
+        "whitelist_receivers": [
+          "0xc9e29dbe851ff1715f31d3715905b87009fcd864"
+        ]
+      }
+    },
+    {
+      "id": "redemption_bot_hyper_evm_1",
+      "name": "Redemption Bot HyperEVM 1",
+      "network": "hyper-evm-mainnet",
+      "paused": false,
+      "signer_id": "redemption_bot_1",
+      "network_type": "evm",
+      "custom_rpc_urls": [
+        {
+          "url": "HYPER_EVM_RPC_URL_1",
+          "weight": 100
+        },
+        {
+          "url": "HYPER_EVM_RPC_URL_2",
+          "weight": 100
+        },
+        {
+          "url": "https://rpc.hyperliquid.xyz/evm",
+          "weight": 20
+        }
+      ],
+      "policies": {
+        "min_balance": 50000000000000000,
+        "eip1559_pricing": true,
+        "gas_limit_estimation": true,
+        "gas_price_cap": 1000000000000,
+        "whitelist_receivers": [
+          "0xe8ec5ae94e8efa68914000b528eb7b7a6470384d",
+          "0xb88339cb7199b77e23db6e890353e22632ba630f",
+          "0xb8ce59fc3717ada4c02eadf9682a9e934f625ebb",
+          "0x5555555555555555555555555555555555555555",
+          "0xfd739d4e423301ce9385c1fb8850539d657c296d",
+          "0x8c6eb3c8d1fddc752684274fb4a3eb98dbe9cd26",
+          "0xaa26b8e5cadd04430c32787ecc3aa325e99681e9",
+          "0xe34c1b5af3d2d969579a6fdb98849a9537534514",
+          "0x744489ee3d540777a66f2cf297479745e0852f7a"
+        ]
+      }
+    }
+  ],
+  "notifications": [],
+  "signers": [
+    {
+      "id": "handler_1",
+      "type": "aws_kms",
+      "config": {
+        "region": "us-west-1",
+        "key_id": "d7f21d00-0003-4581-966b-c5121de50b96"
+      }
+    },
+    {
+      "id": "handler_2",
+      "type": "aws_kms",
+      "config": {
+        "region": "us-west-1",
+        "key_id": "abeef052-42da-498f-b59a-4130db93b036"
+      }
+    },
+    {
+      "id": "handler_3",
+      "type": "aws_kms",
+      "config": {
+        "region": "us-west-1",
+        "key_id": "3b40056f-9635-413a-a770-c20a7836f96d"
+      }
+    },
+    {
+      "id": "handler_4",
+      "type": "aws_kms",
+      "config": {
+        "region": "us-west-1",
+        "key_id": "446bd0e4-c8f7-49a3-9978-9b354a8bcf72"
+      }
+    },
+    {
+      "id": "handler_5",
+      "type": "aws_kms",
+      "config": {
+        "region": "us-west-1",
+        "key_id": "6c03e2c0-1ea3-4038-b356-7abab0c2a6ce"
+      }
+    },
+    {
+      "id": "leverage_bot_1",
+      "type": "aws_kms",
+      "config": {
+        "region": "us-west-1",
+        "key_id": "78a11bcc-7a0b-45fb-b631-ba7d30c5393d"
+      }
+    },
+    {
+      "id": "leverage_bot_2",
+      "type": "aws_kms",
+      "config": {
+        "region": "us-west-1",
+        "key_id": "77a6730e-de06-4c4d-a823-207358b5160d"
+      }
+    },
+    {
+      "id": "leverage_bot_3",
+      "type": "aws_kms",
+      "config": {
+        "region": "us-west-1",
+        "key_id": "a86bad38-ab4e-4949-862d-818d589cce7c"
+      }
+    },
+    {
+      "id": "leverage_bot_4",
+      "type": "aws_kms",
+      "config": {
+        "region": "us-west-1",
+        "key_id": "d52fd3e6-6106-46b4-8098-365c7ea2968e"
+      }
+    },
+    {
+      "id": "leverage_bot_5",
+      "type": "aws_kms",
+      "config": {
+        "region": "us-west-1",
+        "key_id": "4afe18a6-c433-4949-8a83-26aab2400988"
+      }
+    },
+    {
+      "id": "fund_allocator_1",
+      "type": "aws_kms",
+      "config": {
+        "region": "us-west-1",
+        "key_id": "a7f52aa6-fe68-44ab-8a14-8cb0555b9ba4"
+      }
+    },
+    {
+      "id": "fund_allocator_2",
+      "type": "aws_kms",
+      "config": {
+        "region": "us-west-1",
+        "key_id": "064bd79c-da2f-49f9-9853-9470e6fb907d"
+      }
+    },
+    {
+      "id": "fund_allocator_3",
+      "type": "aws_kms",
+      "config": {
+        "region": "us-west-1",
+        "key_id": "8dfb8681-b37e-4a67-83e2-37b770798d2d"
+      }
+    },
+    {
+      "id": "fund_allocator_4",
+      "type": "aws_kms",
+      "config": {
+        "region": "us-west-1",
+        "key_id": "492c7cc4-71f2-4203-8d27-847a51160bae"
+      }
+    },
+    {
+      "id": "fund_allocator_5",
+      "type": "aws_kms",
+      "config": {
+        "region": "us-west-1",
+        "key_id": "f23b263e-e264-4eec-a22b-d20ebb0d5cb3"
+      }
+    },
+    {
+      "id": "liquidator_bot_1",
+      "type": "aws_kms",
+      "config": {
+        "region": "us-west-1",
+        "key_id": "6e1bc828-b4ac-417a-87bb-f989487a1876"
+      }
+    },
+    {
+      "id": "liquidator_bot_2",
+      "type": "aws_kms",
+      "config": {
+        "region": "us-west-1",
+        "key_id": "3dfb7c6b-3c41-46da-85e9-2804a9a507ce"
+      }
+    },
+    {
+      "id": "liquidator_bot_3",
+      "type": "aws_kms",
+      "config": {
+        "region": "us-west-1",
+        "key_id": "a9128782-0b61-4c30-a557-6d10f19a4e73"
+      }
+    },
+    {
+      "id": "liquidator_bot_4",
+      "type": "aws_kms",
+      "config": {
+        "region": "us-west-1",
+        "key_id": "1ff14951-17e8-47f1-a667-92232711d25f"
+      }
+    },
+    {
+      "id": "liquidator_bot_5",
+      "type": "aws_kms",
+      "config": {
+        "region": "us-west-1",
+        "key_id": "eba31c53-0ce8-46ce-8391-1bd99b0c6448"
+      }
+    },
+    {
+      "id": "debt_curator_1",
+      "type": "aws_kms",
+      "config": {
+        "region": "us-west-1",
+        "key_id": "66a43995-20ec-4406-9224-8190c8ecd39f"
+      }
+    },
+    {
+      "id": "debt_curator_2",
+      "type": "aws_kms",
+      "config": {
+        "region": "us-west-1",
+        "key_id": "c97719c4-6410-4991-9fff-622f8e490e2f"
+      }
+    },
+    {
+      "id": "debt_curator_3",
+      "type": "aws_kms",
+      "config": {
+        "region": "us-west-1",
+        "key_id": "870f030b-3ab9-4d43-9dff-ff85ba355410"
+      }
+    },
+    {
+      "id": "debt_curator_4",
+      "type": "aws_kms",
+      "config": {
+        "region": "us-west-1",
+        "key_id": "643c86d7-769d-44bc-b582-cf062ec6e07c"
+      }
+    },
+    {
+      "id": "debt_curator_5",
+      "type": "aws_kms",
+      "config": {
+        "region": "us-west-1",
+        "key_id": "0ab6c65b-09ef-4b97-b8af-1a0d104c01b9"
+      }
+    },
+    {
+      "id": "redemption_bot_1",
+      "type": "aws_kms",
+      "config": {
+        "region": "us-west-1",
+        "key_id": "158c5d3b-04fc-44b6-9b52-8fced9ab7528"
+      }
+    }
+  ],
+  "networks": "./config/networks",
+  "plugins": []
+}

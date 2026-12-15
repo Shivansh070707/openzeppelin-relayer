@@ -1,2 +1,3 @@
-* @OpenZeppelin/relayer-maintainers
-SECURITY.md @OpenZeppelin/product-security @OpenZeppelin/relayer-maintainers
+# Delpho infrastructure/security ownership. Approval counts follow branch rules.
+# Upstream ownership is replaced only on Delpho relayer branches.
+* @JayusJay @rmartey @snnbotchway @ooglec
