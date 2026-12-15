@@ -1,4 +1,4 @@
-name: Openzeppelin Relayer CI/CD Pipeline
+name: Verb Relayer CI/CD Pipeline
 on:
   push:
     branches: [dev, prod]
@@ -10,7 +10,7 @@ env:
   ECR_REPOSITORY_APP: openzeppelin-relayer
   APP_DIR: "${{ github.workspace }}"
   LAMBDA_FUNCTION_NAME: upload-config-to-efs
-  ECS_CLUSTER: delpho-cluster
+  ECS_CLUSTER: verb-cluster
   ECS_SERVICE: openzeppeline
   ECS_TASK_DEFINITION_FAMILY: openzeppeline
   CONTAINER_NAME: openzeppeline
