@@ -1,0 +1,164 @@
+{
+    "relayers": [
+        {
+            "id": "verb-atlas-1",
+            "name": "verb-atlas-1",
+            "network": "hyper-evm-mainnet",
+            "paused": false,
+            "signer_id": "verb-atlas-1",
+            "network_type": "evm",
+            "custom_rpc_urls": [
+                {
+                    "url": "https://rpc.hyperliquid.xyz/evm",
+                    "weight": 100
+                },
+                {
+                    "url": "https://hyperliquid-json-rpc.stakely.io",
+                    "weight": 100
+                }
+            ],
+            "policies": {
+                "min_balance": 0,
+                "eip1559_pricing": true,
+                "gas_limit_estimation": true
+            }
+        },
+        {
+            "id": "verb-atlas-2",
+            "name": "verb-atlas-2",
+            "network": "hyper-evm-mainnet",
+            "paused": false,
+            "signer_id": "verb-atlas-2",
+            "network_type": "evm",
+            "custom_rpc_urls": [
+                {
+                    "url": "https://rpc.hyperliquid.xyz/evm",
+                    "weight": 100
+                },
+                {
+                    "url": "https://hyperliquid-json-rpc.stakely.io",
+                    "weight": 100
+                }
+            ],
+            "policies": {
+                "min_balance": 0,
+                "eip1559_pricing": true,
+                "gas_limit_estimation": true
+            }
+        },
+        {
+            "id": "verb-atlas-3",
+            "name": "verb-atlas-3",
+            "network": "hyper-evm-mainnet",
+            "paused": false,
+            "signer_id": "verb-atlas-3",
+            "network_type": "evm",
+            "custom_rpc_urls": [
+                {
+                    "url": "https://rpc.hyperliquid.xyz/evm",
+                    "weight": 100
+                },
+                {
+                    "url": "https://hyperliquid-json-rpc.stakely.io",
+                    "weight": 100
+                }
+            ],
+            "policies": {
+                "min_balance": 0,
+                "eip1559_pricing": true,
+                "gas_limit_estimation": true
+            }
+        },
+        {
+            "id": "verb-atlas-4",
+            "name": "verb-atlas-4",
+            "network": "hyper-evm-mainnet",
+            "paused": false,
+            "signer_id": "verb-atlas-4",
+            "network_type": "evm",
+            "custom_rpc_urls": [
+                {
+                    "url": "https://rpc.hyperliquid.xyz/evm",
+                    "weight": 100
+                },
+                {
+                    "url": "https://hyperliquid-json-rpc.stakely.io",
+                    "weight": 100
+                }
+            ],
+            "policies": {
+                "min_balance": 0,
+                "eip1559_pricing": true,
+                "gas_limit_estimation": true
+            }
+        },
+        {
+            "id": "verb-atlas-5",
+            "name": "verb-atlas-5",
+            "network": "hyper-evm-mainnet",
+            "paused": false,
+            "signer_id": "verb-atlas-5",
+            "network_type": "evm",
+            "custom_rpc_urls": [
+                {
+                    "url": "https://rpc.hyperliquid.xyz/evm",
+                    "weight": 100
+                },
+                {
+                    "url": "https://hyperliquid-json-rpc.stakely.io",
+                    "weight": 100
+                }
+            ],
+            "policies": {
+                "min_balance": 0,
+                "eip1559_pricing": true,
+                "gas_limit_estimation": true
+            }
+        }
+    ],
+    "signers": [
+        {
+            "id": "verb-atlas-1",
+            "type": "aws_kms",
+            "config": {
+                "key_id": "arn:aws:kms:eu-north-1:162956754126:key/ba0c7386-a633-4b8a-ac3e-08a28855222f",
+                "region": "eu-north-1"
+            }
+        },
+        {
+            "id": "verb-atlas-2",
+            "type": "aws_kms",
+            "config": {
+                "key_id": "arn:aws:kms:eu-north-1:162956754126:key/5ff7980e-5caf-46fd-a6fc-5a0006093e93",
+                "region": "eu-north-1"
+            }
+        },
+        {
+            "id": "verb-atlas-3",
+            "type": "aws_kms",
+            "config": {
+                "key_id": "arn:aws:kms:eu-north-1:162956754126:key/a7b6149f-2e1c-44a1-be43-8292d27555f4",
+                "region": "eu-north-1"
+            }
+        },
+        {
+            "id": "verb-atlas-4",
+            "type": "aws_kms",
+            "config": {
+                "key_id": "arn:aws:kms:eu-north-1:162956754126:key/02928e5c-3c60-43f2-ac35-85b23fd1c062",
+                "region": "eu-north-1"
+            }
+        },
+        {
+            "id": "verb-atlas-5",
+            "type": "aws_kms",
+            "config": {
+                "key_id": "arn:aws:kms:eu-north-1:162956754126:key/5e6e5a55-3c30-4f1a-8ad5-ec0cbb90fcf7",
+                "region": "eu-north-1"
+            }
+        }
+    ],
+    "notifications": [],
+    "networks": "./config/networks",
+    "plugins": []
+}
