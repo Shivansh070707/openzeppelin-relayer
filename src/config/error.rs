@@ -48,3 +48,4 @@ pub enum ConfigFileError {
     #[error("Invalid timeout: {0}")]
     InvalidTimeout(u64),
 }
+
