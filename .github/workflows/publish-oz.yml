@@ -1,0 +1,41 @@
+name: Publish OZ dev image
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out OZ source
+        uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6
+        with:
+          ref: refs/heads/dev
+          persist-credentials: false
+
+      - name: Sign in to AWS
+        uses: aws-actions/configure-aws-credentials@7474bc4690e29a8392af63c5b98e7449536d5c3a # v4
+        with:
+          role-to-assume: arn:aws:iam::162956754126:role/verb-dev-oz-ecr-push
+          aws-region: eu-north-1
+          allowed-account-ids: '162956754126'
+
+      - name: Build and push the OZ image
+        shell: bash
+        run: |
+          set -euo pipefail
+          registry=162956754126.dkr.ecr.eu-north-1.amazonaws.com
+          revision=$(git rev-parse --short=12 HEAD)
+          tag="dev-${revision}-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          image="$registry/openzeppelin-relayer:$tag"
+
+          aws ecr get-login-password --region eu-north-1 |
+            docker login --username AWS --password-stdin "$registry"
+          docker build --platform linux/amd64 --file Dockerfile.production --tag "$image" .
+          docker push "$image"
+          printf 'OZ image: `%s`\n\nTerraform image_tag: `%s`\n' "$image" "$tag" >> "$GITHUB_STEP_SUMMARY"
